@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQs - Kyankima</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+<header>
+    <h1>Kyankima Women's Cooperative</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="health.html">Health Tips</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Frequently Asked Questions</h2>
+
+    <button class="faq">What products do you sell?</button>
+    <div class="answer">We sell agricultural produce and handmade crafts.</div>
+
+    <button class="faq">How can I order?</button>
+    <div class="answer">You can contact us via phone or email.</div>
+
+</section>
+
+<footer>
+    <p>📍 Mukono District | 📞 +256 XXX XXX | ✉️ email@example.com</p>
+</footer>
+
+<script>
+let faqs = document.querySelectorAll(".faq");
+faqs.forEach(btn => {
+    btn.addEventListener("click", () => {
+        btn.nextElementSibling.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>
